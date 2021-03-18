@@ -54,7 +54,7 @@ Using the information above a config, that reaplces the diffuse textures with re
     }
 ]
 ```
-All the textures are in the same directory, but a variety of ways is used to point at them. The cofig is saved to the **configs** directory of the module as `iron_helmet_config.json`.
+All the textures are in the same directory, but a variety of ways is used to point at them. The config is saved to the **configs** directory of the module as `iron_helmet_config.json`.
 
 Next step is to run Texture Set Creator with the above config. A plugin that overrides the original Iron Helmet records is used. The following pictures showcase the process:
 
