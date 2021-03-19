@@ -29,7 +29,7 @@ Using the information above a config, that reaplces the diffuse textures with re
                 "textures": [
                     {
                         "original": "HelmetPlate.dds",
-                        "new": "textures/armor/iron/m/HelmetPlate_green.dds"
+                        "new": "armor/iron/m/HelmetPlate_green.dds"
                     },
                     {
                         "original": "/m/HelmetPlate01.dds",
@@ -54,7 +54,7 @@ Using the information above a config, that reaplces the diffuse textures with re
     }
 ]
 ```
-All the textures are in the same directory, but a variety of ways is used to point at them for showcase purposes. The config is saved to the **configs** directory of the module as `iron_helmet_config.json`.
+All the textures are in the same directory, but a variety of ways is used to point at them for showcase purposes. New taxture paths shouldn't start with the `texture` directory as texture sets look for textures from `data/textures/` by default. The config is saved to the **configs** directory of the module as `iron_helmet_config.json`.
 
 Next step is to run Texture Set Creator with the above config. A plugin that overrides the original Iron Helmet records is used. The following pictures showcase the process:
 
