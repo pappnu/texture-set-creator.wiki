@@ -56,7 +56,7 @@ Using the information above a config, that reaplces the diffuse textures with re
 ```
 All the textures are in the same directory, but a variety of ways is used to point at them for showcase purposes. New texture paths shouldn't start with the `texture` directory as texture sets look for textures from `data/textures/` by default. The config is saved to the `configs` directory of the module as `iron_helmet_config.json`.
 
-Next step is to run Texture Set Creator with the above config. A plugin that overrides the original Iron Helmet records is used. The following pictures showcase the process:
+Next step is to run Texture Set Creator within zEdit with the above config. A plugin that overrides the original Iron Helmet records is used. The following pictures showcase the process:
 
 ![](https://user-images.githubusercontent.com/48054147/111688926-106a2200-8834-11eb-9852-448ceb9330f3.png)
 
