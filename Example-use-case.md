@@ -1,6 +1,6 @@
 This example shows how to use the Texture Set Creator to make red, green and blue variants for the Iron Helmet in Skyrim SE. It is assumed that the Iron Helmet models are already available as loose files.
 
-Nifskope can be used to inspect the models' texture paths:
+[Nifskope](https://github.com/niftools/nifskope) can be used to inspect the models' texture paths:
 ![](https://user-images.githubusercontent.com/48054147/111678920-77360e00-8829-11eb-8a3f-e2b0c389cb29.png)
 ![](https://user-images.githubusercontent.com/48054147/111679037-916fec00-8829-11eb-9fca-5edc3b4da701.png)
 
