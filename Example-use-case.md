@@ -65,3 +65,6 @@ Next step is to run Texture Set Creator within zEdit with the above config. A pl
 ![](https://user-images.githubusercontent.com/48054147/111688421-db5dcf80-8833-11eb-9f7c-74607c6182cc.png)
 
 ![](https://user-images.githubusercontent.com/48054147/111688631-e87abe80-8833-11eb-8439-6270d5635f07.png)
+
+Result ingame:
+![](https://user-images.githubusercontent.com/48054147/113303675-ff2c1580-9309-11eb-8a8d-bb523bdff118.jpg)
